@@ -1,0 +1,2 @@
+var tooMany = readFile("test.txt", "test2.txt");
+print tooMany;

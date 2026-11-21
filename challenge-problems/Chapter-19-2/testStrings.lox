@@ -1,0 +1,11 @@
+print "hello";
+print "hello" + " world";
+print "abc" + "def" + "ghi";
+print "" + "empty";
+
+print "";
+print "abc";
+print "abc" + "def";
+print "one" + "two" + "three";
+print "" + "abc";
+print "abc" + "";

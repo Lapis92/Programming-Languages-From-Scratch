@@ -1,0 +1,15 @@
+fun benchmark(n) {
+  var i = 1;
+  var result = 0;
+
+  while (i < n) {
+    result = result + i * 2 - 1;
+    i = i + 1;
+  }
+
+  return result;
+}
+
+var start = clock();
+print benchmark(100000000);
+print clock() - start;

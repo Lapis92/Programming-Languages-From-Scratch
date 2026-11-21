@@ -1,0 +1,2 @@
+var contents = readFile("filereadTest/testpipe");
+print contents;

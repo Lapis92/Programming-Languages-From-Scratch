@@ -1,0 +1,14 @@
+var A = readFile("seashells/she.txt");
+var B = readFile("seashells/sells.txt");
+var C = readFile("seashells/seashells.txt");
+var D = readFile("seashells/seashore.txt");
+
+print A + " " + B + " " + C + " by the " + D + ".";
+print "the shells " + A + " " + B + " are surely " + C + ".";
+print "so if " + A + " " + B + " shells on the " + D + ",";
+print "i'm sure " + A + " " + B + " " + D + " shells.";
+
+//she sells seashells by the seashore.
+//the shells she sells are surely seashells.
+//so if she sells shells on the seashore,
+//i'm sure she sells seashore shells.

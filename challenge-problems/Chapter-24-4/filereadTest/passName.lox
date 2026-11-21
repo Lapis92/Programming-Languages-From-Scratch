@@ -1,0 +1,3 @@
+var fileName = "filereadTest/example.txt";
+var contents = readFile(fileName);
+print contents;

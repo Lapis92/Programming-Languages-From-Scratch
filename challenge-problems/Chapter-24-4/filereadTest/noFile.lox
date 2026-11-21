@@ -1,0 +1,2 @@
+var notSpecified = readFile();
+print notSpecified;

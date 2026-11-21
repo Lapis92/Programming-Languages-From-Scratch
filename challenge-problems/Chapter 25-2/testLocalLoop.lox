@@ -1,0 +1,21 @@
+var first;
+var second;
+
+for (var i = 1; i <= 2; i = i + 1) {
+  if (i == 1) {
+    fun firstClosure() {
+      print i;
+    }
+
+    first = firstClosure;
+  } else {
+    fun secondClosure() {
+      print i;
+    }
+
+    second = secondClosure;
+  }
+}
+
+first();
+second();
