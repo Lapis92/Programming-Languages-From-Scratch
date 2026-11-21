@@ -1,0 +1,38 @@
+fun vector(x, y) {
+  // Coordinate methods.
+  fun getX() {
+    return x;
+  }
+
+  fun getY() {
+    return y;
+  }
+
+  // Addition method.
+  fun add(other) {
+    return vector(
+      x + other("x")(),
+      y + other("y")()
+    );
+  }
+
+  // Method dispatcher.
+  fun method(name) {
+    if (name == "x") return getX;
+    if (name == "y") return getY;
+    if (name == "add") return add;
+  }
+
+  return method;
+}
+
+var v1 = vector(2, 3);
+var v2 = vector(4, 5);
+
+print v1("x")();       // 2
+print v1("y")();       // 3
+
+var v3 = v1("add")(v2);
+
+print v3("x")();       // 6
+print v3("y")();       // 8
