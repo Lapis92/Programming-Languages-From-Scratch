@@ -1,0 +1,9 @@
+print "literal";
+
+print "hello " + "world";
+
+fun makeString() {
+  return "left" + "right";
+}
+
+print makeString();

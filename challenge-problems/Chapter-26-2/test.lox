@@ -1,0 +1,5 @@
+fun test() {
+  return "objects work";
+}
+
+print test();

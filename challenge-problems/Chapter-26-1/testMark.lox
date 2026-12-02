@@ -1,0 +1,17 @@
+fun link(previous) {
+  fun node() {
+    return previous;
+  }
+
+  return node;
+}
+
+var chain = nil;
+var i = 0;
+
+while (i < 10000) {
+  chain = link(chain);
+  i = i + 1;
+}
+
+print i;
